@@ -39,7 +39,7 @@ A powerful, multi-server Discord moderation bot written in Rust with Supabase ba
 
 1. Create a free account at [Supabase](https://supabase.com)
 2. Create a new project
-3. Go to SQL Editor and run the `supabase_setup.sql` script
+3. Go to SQL Editor and run the `supabase_setup.sql` script Warning currently brocken/not up to date
 4. Go to Settings → API
 5. Copy your project URL and anon/service key
 
